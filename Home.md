@@ -9,6 +9,6 @@ become ordia
 source ~/www/python/venv/bin/activate
 cd ~/www/python/ordia ; git pull
 pip install -rrequirements.txt
-webservice2 uwsgi-python restart  # Wait and pray
+webservice --backend=kubernetes python restart
 tail -f ~/uwsgi.log  # look at web log
 ```
