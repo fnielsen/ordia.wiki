@@ -45,6 +45,7 @@ Login to login.tools.wmflabs.org
 
 ```
 become ordia
+webservice --backend=kubernetes python shell
 source ~/www/python/venv/bin/activate
 cd ~/www/python/ordia ; git pull
 pip install -rrequirements.txt
