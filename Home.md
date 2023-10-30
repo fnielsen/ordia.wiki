@@ -45,12 +45,12 @@ Login to login.tools.wmflabs.org
 
 ```
 become ordia
-webservice --backend=kubernetes python3.7 shell
+webservice --backend=kubernetes python3.9 shell
 source ~/www/python/venv/bin/activate
 cd ~/www/python/ordia ; git pull
 # pip install -rrequirements.txt
 logout
-webservice --backend=kubernetes python3.7 restart
+webservice --backend=kubernetes python3.9 restart
 tail -f ~/uwsgi.log  # look at web log
 ```
 
