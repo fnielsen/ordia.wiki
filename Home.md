@@ -56,4 +56,4 @@ tail -f ~/uwsgi.log  # look at web log
 
 Toolforge monitoring:
 - https://tools.wmflabs.org/k8s-status/namespaces/tool-ordia/
-- https://grafana-labs.wikimedia.org/d/toolforge-k8s-namespace-resources/kubernetes-namespace-resources?orgId=1&var-namespace=tool-ordia&refresh=5m
+- https://grafana.wmcloud.org/d/TJuKfnt4z/kubernetes-namespace?orgId=1&var-namespace=tool-ordia&var-cluster=prometheus-tools
